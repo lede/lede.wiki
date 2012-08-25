@@ -2,7 +2,7 @@
 * Hosting Service: Rackspace
 * Hostname: apollo01 
 * IP Address: 50.56.87.135
-* Username: <firstname> 
+* Username: \<firstname\> 
 * Initial password: <username>dbpass
 
 ####Spec
