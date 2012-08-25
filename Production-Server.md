@@ -9,6 +9,7 @@
 * PostgreSQL 9.1
 * Redis 2.4
 * Node 0.8.8
+* Nginx 1.2.3
 
 ####Spec
 <pre>
