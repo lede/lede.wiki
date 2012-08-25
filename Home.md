@@ -21,6 +21,10 @@ Provide the user with relevant, timely news.
 
 [[Sending transactional email]]
 
+## Tools
+
+[[Litmus]]
+
 ## Marketing
 
 [[Identity]]
