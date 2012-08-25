@@ -30,3 +30,11 @@ make && make test
 sudo make && sudo make test
 sudo make install
 </pre>
+
+## Nginx
+<pre>
+cd /opt
+sudo wget http://nginx.org/packages/centos/6/noarch/RPMS/nginx-release-centos-6-0.el6.ngx.noarch.rpm
+sudo rpm -ivh nginx-release-centos-6-0.el6.ngx.noarch.rpm 
+sudo yum install nginx
+</pre>
