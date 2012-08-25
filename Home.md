@@ -3,10 +3,10 @@
 Unbury the lede.
 
 ## People
-* Justin Fyles
-* Shane Gibbons
-* Jon Hayden
-* Ryan Meador
+* Justin
+* Shane
+* Jon
+* Ryan
 
 ## Process
 
