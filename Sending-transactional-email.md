@@ -1,3 +1,3 @@
-## [SendGrid | http://sendgrid.com]
+## [[SendGrid http://sendgrid.com]]
 
 ### Credentials
