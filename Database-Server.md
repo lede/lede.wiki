@@ -4,7 +4,7 @@
     IP address: 50.56.87.135
     User Name: <firstname> 
     Initial password: <username>dbpass
-
+<pre>
 specs:
   [jon@apollo01 ~]$ grep MHz /proc/cpuinfo && free -m
   cpu MHz         : 2200.088 
@@ -27,7 +27,7 @@ specs:
   Filesystem            Size  Used Avail Use% Mounted on
   /dev/xvda1             38G  1.4G   35G   4% /
   tmpfs                 497M     0  497M   0% /dev/shm
-
+</pre>
 
 
 ###Development Databases
