@@ -17,7 +17,7 @@ Provide the user with relevant, timely news.
 
 [[Production Server]]
 
-[[Setting up the Enviornment]]
+[[Setting up the environment]]
 
 ## Marketing
 
