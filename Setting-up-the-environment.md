@@ -26,8 +26,8 @@ sudo wget http://nodejs.org/dist/v0.8.8/node-v0.8.8.tar.gz
 sudo tar xvf node-v0.8.8.tar.gz 
 cd node-v0.8.8
 sudo ./configure 
-make && make test
-sudo make && sudo make test
+sudo make 
+sudo make test
 sudo make install
 </pre>
 
