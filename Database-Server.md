@@ -32,7 +32,8 @@ specs:
 
 ###Development Databases
 Each user has been assigned a dedicated database on apollo01. 
-  database: dev_<username> 
-  password: <username>dbpass
+
+    database: dev_<username> 
+    password: <username>dbpass
 
 ##Production Database
