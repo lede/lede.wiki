@@ -1,0 +1,30 @@
+## PostgreSQL
+<pre>
+cd /opt
+sudo wget http://yum.postgresql.org/9.2/redhat/rhel-6-x86_64/pgdg-centos92-9.2-5.noarch.rpm
+sudo rpm -ivh pgdg-centos92-9.2-5.noarch.rpm
+sudo yum install postgresql91-server
+</pre>
+
+## Redis
+<pre>
+sudo yum install tcl
+cd /opt
+sudo wget http://redis.googlecode.com/files/redis-2.4.16.tar.gz
+sudo tar xvf redis-2.4.16.tar.gz
+cd redis-2.4.16
+sudo make
+sudo make test
+sudo make install
+</pre>
+
+## Node
+<pre>
+sudo wget http://nodejs.org/dist/v0.8.8/node-v0.8.8.tar.gz
+sudo tar xvf node-v0.8.8.tar.gz 
+cd node-v0.8.8
+sudo ./configure 
+make && make test
+sudo make && sudo make test
+sudo make install
+</pre>
