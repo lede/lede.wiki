@@ -5,6 +5,12 @@
 * Username: \<firstname\> 
 * Initial password: <username>dbpass
 
+###Stack
+* CentOS 6.3
+* PostgreSQL 9.1
+* Redis 2.4
+* Node 0.8.8
+
 ####Spec
 <pre>
 [jon@apollo01 ~]$ grep MHz /proc/cpuinfo && free -m && df -h
