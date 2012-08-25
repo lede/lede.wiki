@@ -1,5 +1,4 @@
 ###Server Details
-* Hosting Service: Rackspace
 * Hostname: apollo01 
 * IP Address: 50.56.87.135
 * Username: \<firstname\> 
@@ -35,3 +34,10 @@ Each user has been assigned a dedicated database on apollo01.
     password: <username>dbpass
 
 ##Production Database
+
+
+## Hosting
+* Provider: Rackspace
+* Account
+  * username: jhayden211
+  * password: RackspaceHangover123!
