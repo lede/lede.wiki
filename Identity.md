@@ -1,8 +1,8 @@
 # Brand Identity
 
 ## Colors:
-Lede red: #C80815
-Lede Charcoal: #333
+* Lede red: #C80815
+* Lede Charcoal: #333
 
 ## Fonts:
 
