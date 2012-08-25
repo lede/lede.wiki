@@ -1,11 +1,12 @@
 ###Server Details
-    Hosting Service: Rackspace
-    Hostname: apollo01 
-    IP address: 50.56.87.135
-    User Name: <firstname> 
-    Initial password: <username>dbpass
+*Hosting Service: Rackspace
+*Hostname: apollo01 
+*IP Address: 50.56.87.135
+*Username: <firstname> 
+*Initial password: <username>dbpass
+
+####Spec
 <pre>
-specs:
   [jon@apollo01 ~]$ grep MHz /proc/cpuinfo && free -m
   cpu MHz         : 2200.088 
   cpu MHz         : 2200.088
