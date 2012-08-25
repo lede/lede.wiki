@@ -1,3 +1,5 @@
+These instructions assume a RedHat-like enviornment.  These were tested on CentOS 6.3
+
 ## PostgreSQL
 <pre>
 cd /opt
