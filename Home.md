@@ -19,6 +19,8 @@ Provide the user with relevant, timely news.
 
 [[Setting up the environment]]
 
+[[Sending transactional email]]
+
 ## Marketing
 
 [[Identity]]
