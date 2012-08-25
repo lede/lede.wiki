@@ -1,1 +1,1 @@
-Welcome to the news wiki!
+[Database Server]
