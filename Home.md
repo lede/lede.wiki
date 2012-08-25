@@ -24,3 +24,7 @@ Provide the user with relevant, timely news.
 ## Marketing
 
 [[Identity]]
+
+## Internal
+
+[[Google apps]]
