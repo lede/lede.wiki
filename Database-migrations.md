@@ -1,7 +1,7 @@
 ## Library and general documentation
 [db-migrate](https://github.com/nearinfinity/node-db-migrate)
 
-Consult the package.json file in 
+For dependencies consult the package.json file in 
     lede/src/core/package.json
 
 ##  How to use it
