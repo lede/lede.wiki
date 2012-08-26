@@ -56,4 +56,9 @@ sudo yum update
 <pre>
 cd /opt
 sudo yum install exim
+service postfix stop
+chkconfig postfix off
+alternatives --config mta
+chkconfig exim on
+service exim start
 </pre>
