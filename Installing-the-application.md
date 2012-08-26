@@ -8,3 +8,16 @@
 1. As user, run `npm link FastLegS`.
 1. In each of the backend directories (core, indexer, scheduler, discoverer, etc), run `npm update`.
 1. You should be ready to run any of the backend components!  You run them as `node <app> <path to your core/settings/settings-<username>.js file>`.
+
+## Troubleshooting
+
+If you encounter the following error:
+<pre>
+Checking for header expat.h              : not installed 
+lede/src/indexer/node_modules/nodepie/node_modules/xml2json/node_modules/node-expat/wscript:13: error: the configuration failed (see 'lede/src/indexer/node_modules/nodepie/node_modules/xml2json/node_modules/node-expat/build/config.log')
+</pre>
+
+Install expat-devel like so:
+<pre>
+sudo yum install expat-devel
+</pre>
