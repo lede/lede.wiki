@@ -57,6 +57,12 @@ Install expat-devel like so:
 sudo yum install expat-devel
 </pre>
 
+Or, with apt for Ubuntu:
+<pre>
+sudo apt-get install expat
+sudo apt-get install libexpat1-dev
+</pre>
+
 If you encounter the following error:
 ```
 Exception: Call to 'pg_config --libdir' returned exit status 127. while trying to load binding.gyp
