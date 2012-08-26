@@ -1,5 +1,5 @@
 ## Library and general documentation
-    db-migrate https://github.com/nearinfinity/node-db-migrate
+    [db-migrate](https://github.com/nearinfinity/node-db-migrate)
 
 ##  How to use it
 
