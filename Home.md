@@ -23,6 +23,8 @@ Provide the user with relevant, timely news.
 
 [[Database migrations]]
 
+[[Installing the application]]
+
 ## Tools
 
 [[Litmus]]
