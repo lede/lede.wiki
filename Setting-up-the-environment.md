@@ -62,3 +62,6 @@ sudo alternatives --config mta
 sudo chkconfig exim on
 sudo service exim start
 </pre>
+
+## The app
+You'll probably want to [install the application](Installing-the-application).
