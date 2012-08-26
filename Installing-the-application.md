@@ -1,4 +1,5 @@
-# Backend app and dependencies
+## Backend app and dependencies
+
 1. Install Node per the instructions on [[Setting up the environment]].
 1. Clone the FastLegS repo from the Lede project (this is our own fork of it) into a directory on your system that is NOT inside your main Lede checkout.
 1. `cd` into the FastLegS directory.
