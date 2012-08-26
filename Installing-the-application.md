@@ -2,11 +2,39 @@
 
 1. Install Node per the instructions on [[Setting up the environment]].
 1. Clone the FastLegS repo from the Lede project (this is our own fork of it) into a directory on your system that is NOT inside your main Lede checkout.
-1. `cd` into the FastLegS directory.
+
+    cd 
+    git clone git@github.com:lede/FastLegS.git
+    cd FastLegS
+   
 1. As root, run `npm link`.
-1. `cd` into the core directory under Lede
-1. As user, run `npm link FastLegS`.
-1. In each of the backend directories (core, indexer, scheduler, discoverer, notifier, npm, etc), run `npm update`.
+
+    su - 
+    cd /home/user/FastLegS
+    npm link
+
+1. As user, `cd` into the core directory and run `npm link FastLegS`
+
+    exit
+    cd /home/user/lede/src/core
+    npm link FastLegS
+    
+
+1. In each of the backend directories (core, indexer, scheduler, discoverer, notifier, db, etc), run `npm update`.
+
+    cd /home/user/lede/core
+    npm update
+    cd ../indexer
+    npm update
+    cd ../scheduler
+    npm update
+    cd ../discoverer
+    npm update
+    cd ../notifier
+    npm update
+    cd ../db
+    npm update
+
 1. You should be ready to run any of the backend components!  You run them as `node <app> <path to your core/settings/settings-<username>.js file>`.
 
 ## Troubleshooting
