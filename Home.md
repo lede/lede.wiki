@@ -15,8 +15,6 @@ Provide the user with relevant, timely news.
 
 ## Technology
 
-[[Database]]
-
 [[Production server]]
 
 [[Setting up the environment]]
