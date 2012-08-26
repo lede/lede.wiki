@@ -6,18 +6,18 @@
 ### Create a new migration
 <pre>
 cd lede/src/db
-db-migrate create \<migration_name\> 
+db-migrate create migration_name 
 </pre>
 
 ### Migrate up
 <pre>
 cd lede/src/db
-db-migrate up --config database.json -e dev_jon
+db-migrate up --config database.json -e dev_username
 </pre>
 
 ### Migrate down
 
 <pre>
 cd lede/src/db
-db-migrate down --config database.json -e dev_jon
+db-migrate down --config database.json -e dev_username
 </pre>
