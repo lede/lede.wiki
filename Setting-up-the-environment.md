@@ -5,7 +5,7 @@ These instructions assume a RedHat-like enviornment.  These were tested on CentO
 cd /opt
 sudo wget http://yum.postgresql.org/9.2/redhat/rhel-6-x86_64/pgdg-centos92-9.2-5.noarch.rpm
 sudo rpm -ivh pgdg-centos92-9.2-5.noarch.rpm
-sudo yum install postgresql91-server
+sudo yum install postgresql92-server
 </pre>
 
 ## Redis
