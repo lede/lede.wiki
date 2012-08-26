@@ -38,9 +38,7 @@ sudo make install
 
 ## Ruby
 <pre>
-cd
-curl -L https://get.rvm.io | bash -s stable --ruby
-source /home/user/.rvm/scripts/rvm
+sudo yum install ruby ruby-gems
 </pre>
 
 ## Nginx
