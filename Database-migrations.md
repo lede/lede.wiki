@@ -16,12 +16,12 @@ db-migrate create migration_name
 ### Migrate up
 <pre>
 cd lede/src/db
-db-migrate up --config database.json -e dev_username
+db-migrate up --config database.json -e dev_username|production
 </pre>
 
 ### Migrate down
 
 <pre>
 cd lede/src/db
-db-migrate down --config database.json -e dev_username
+db-migrate down --config database.json -e dev_username|production
 </pre>
