@@ -38,7 +38,7 @@ sudo make install
 
 ## Ruby
 <pre>
-sudo yum install ruby ruby-gems
+sudo yum install ruby rubygems
 </pre>
 
 ## Nginx
