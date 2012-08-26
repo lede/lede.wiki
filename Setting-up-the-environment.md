@@ -43,3 +43,17 @@ sudo wget http://nginx.org/packages/centos/6/noarch/RPMS/nginx-release-centos-6-
 sudo rpm -ivh nginx-release-centos-6-0.el6.ngx.noarch.rpm 
 sudo yum install nginx
 </pre>
+
+## EPEL Repository
+<pre>
+cd /opt 
+sudo wget http://mirror.itc.virginia.edu/fedora-epel/6/i386/epel-release-6-7.noarch.rpm
+sudo yum install epel-release-6-7.noarch.rpm
+sudo yum update
+</pre>
+
+## Exim
+<pre>
+cd /opt
+sudo yum install exim
+</pre>
