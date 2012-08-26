@@ -21,6 +21,8 @@ Provide the user with relevant, timely news.
 
 [[Sending transactional email]]
 
+[[Database migrations]]
+
 ## Tools
 
 [[Litmus]]
