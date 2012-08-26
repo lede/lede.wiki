@@ -6,7 +6,7 @@
 1. As root, run `npm link`.
 1. `cd` into the core directory under Lede
 1. As user, run `npm link FastLegS`.
-1. In each of the backend directories (core, indexer, scheduler, discoverer, etc), run `npm update`.
+1. In each of the backend directories (core, indexer, scheduler, discoverer, notifier, etc), run `npm update`.
 1. You should be ready to run any of the backend components!  You run them as `node <app> <path to your core/settings/settings-<username>.js file>`.
 
 ## Troubleshooting
