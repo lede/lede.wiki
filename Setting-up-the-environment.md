@@ -1,5 +1,10 @@
 These instructions assume a RedHat-like enviornment.  These were tested on CentOS 6.3
 
+## Build enviornment
+<pre>
+sudo yum groupinstall "Development Tools"
+</pre>
+
 ## PostgreSQL
 <pre>
 cd /opt
