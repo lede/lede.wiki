@@ -36,6 +36,13 @@ sudo make test
 sudo make install
 </pre>
 
+## Rbuy
+<pre>
+cd
+curl -L https://get.rvm.io | bash -s stable --ruby
+source /home/user/.rvm/scripts/rvm
+</pre>
+
 ## Nginx
 <pre>
 cd /opt
