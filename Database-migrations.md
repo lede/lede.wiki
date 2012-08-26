@@ -2,6 +2,7 @@
 [db-migrate](https://github.com/nearinfinity/node-db-migrate)
 
 For dependencies consult the package.json file in 
+
     lede/src/core/package.json
 
 ##  How to use it
