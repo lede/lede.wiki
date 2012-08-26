@@ -28,7 +28,7 @@
 1. In each of the backend directories (core, indexer, scheduler, discoverer, notifier, db, etc), run `npm update`.
 
 <pre>
-    cd /home/user/lede/core
+    cd /home/user/lede/src/core
     npm update
     cd ../indexer
     npm update
