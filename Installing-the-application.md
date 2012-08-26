@@ -56,3 +56,13 @@ Install expat-devel like so:
 <pre>
 sudo yum install expat-devel
 </pre>
+
+If you encounter the following error:
+```
+Exception: Call to 'pg_config --libdir' returned exit status 127. while trying to load binding.gyp
+```
+
+Install postgresql92-devel like so:
+<pre>
+sudo yum install postgresql92-devel
+</pre>
