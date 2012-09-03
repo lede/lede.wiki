@@ -35,7 +35,7 @@ Each user has been assigned a dedicated database on apollo01.
     password: <username>dbpass
 
 ##Production Database
-
+Database configuration files reside in `/var/lib/pgsql/9.1/data/`
 
 ## Hosting
 * Provider: Rackspace
