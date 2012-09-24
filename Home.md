@@ -25,6 +25,10 @@ Provide the user with relevant, timely news.
 
 [[Installing the application]]
 
+## Maintaining the applications
+
+[[Monitoring]]
+
 ## Tools
 
 [[Litmus]]
