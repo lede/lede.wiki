@@ -25,6 +25,8 @@ Provide the user with relevant, timely news.
 
 [[Installing the application]]
 
+[[Future scaling]]
+
 ## Maintaining the applications
 
 [[Monitoring]]
