@@ -2,7 +2,7 @@
 
 Unbury the lede.
 
-[[Missions]]
+[[Mission]]
 
 ## People
 * Justin
