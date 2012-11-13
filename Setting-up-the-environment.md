@@ -10,6 +10,7 @@ sudo yum groupinstall "Development Tools"
 cd /opt
 sudo wget http://yum.postgresql.org/9.2/redhat/rhel-6-x86_64/pgdg-centos92-9.2-5.noarch.rpm
 sudo rpm -ivh pgdg-centos92-9.2-5.noarch.rpm
+sudo yum install postgresql92-devel
 sudo yum install postgresql92-server
 </pre>
 
