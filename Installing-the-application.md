@@ -7,6 +7,7 @@
     cd 
     git clone git@github.com:lede/FastLegS.git
     cd FastLegS
+    npm update
 </pre>
    
 1. As root, run `npm link`.
