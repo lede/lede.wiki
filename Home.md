@@ -41,6 +41,8 @@ Provide the user with relevant, timely news.
 
 [[Identity]]
 
+[[Profit Models]]
+
 ## Internal
 
 [[Google apps]]
