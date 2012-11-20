@@ -8,3 +8,6 @@ Database scaling will become an issue especially with tracking the graphs of pos
 ## Processor and memory usage
 ### Monitoring
 * [Nodetime](http://nodetime.com/)
+
+## Design
+* http://design.chrismuzilla.com/portfolio/index.html
