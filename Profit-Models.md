@@ -8,3 +8,4 @@ Possible profit models
 * QR Codes
   * sell the QR codes/API access they point to
   * put it on your print advertisements (in meatspace) and then people can Lede your company so they start seeing stories related to it
+  * Note: I really like this one the best since it doesn't violate the idea of not influencing what people get, only what people feed it.  Obviously, it has the least immediate (and possibly lucrative) return, but eh, worth it IMO [Justin]
