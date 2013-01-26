@@ -6,7 +6,6 @@ Unbury the lede.
 
 ## People
 * Justin
-* Shane
 * Jon
 * Ryan
 
