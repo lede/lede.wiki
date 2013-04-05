@@ -28,6 +28,8 @@ Provide the user with relevant, timely news.
 
 [[Future scaling]]
 
+[[API Security]]
+
 ## Maintaining the applications
 
 [[Monitoring]]
